@@ -18,7 +18,7 @@ import weblab  # noqa: E402
 from crew import build_crew  # noqa: E402
 from labkit.mock_openai import MockOpenAI  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-crewai"
+REPO = "https://github.com/Irfandroid/crewai"
 
 
 async def handler(values: dict) -> dict:
